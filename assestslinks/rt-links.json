@@ -1,1 +1,1 @@
-{"v":1,"pages":{"home.html":["http://www.w3.org/2000/svg","map.html","missions.html","profile.html"],"map.html":["http://www.w3.org/2000/svg","missions.html"],"missions.html":["map.html","missions.json","profile.html"]}}
+{"v":1,"pages":{"home.html":["http://www.w3.org/2000/svg","map.html","missions.html","profile.html"],"map.html":["http://www.w3.org/2000/svg","missions.html"],"missions.html":["map.html","missions.json","profile.html"],"profile.html":["home.html"]}}
