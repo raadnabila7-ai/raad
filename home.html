@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>الصفحة الرئيسية</title>
+    <style>
+        :root {
+            --primary: #4CAF50;
+            --primary-dark: #388E3C;
+            --accent: #FFC107;
+            --highlight: #FF5722;
+            --control: #2196F3;
+        }
+        body {
+            margin: 0;
+            padding-top: env(safe-area-inset-top);
+            padding-bottom: env(safe-area-inset-bottom);
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-size: 1.5rem;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .container {
+            padding: 1rem;
+        }
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 1rem;
+            overflow: hidden;
+            transition: transform 0.2s ease;
+        }
+        .card:active {
+            transform: scale(0.98);
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+        }
+        .card-content {
+            padding: 1rem;
+        }
+        .card-content h3 {
+            margin: 0 0 0.5rem;
+            color: var(--primary-dark);
+        }
+        .card-content p {
+            margin: 0;
+            color: #666;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 1rem;
+            background-color: var(--control);
+            color: white;
+            border: none;
+            border-radius: 0 0 8px 8px;
+            font-size: 1rem;
+            text-align: center;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+        .btn:active {
+            background-color: var(--primary-dark);
+        }
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+        }
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+        }
+        footer a:active {
+            color: var(--accent);
+        }
+    </style>
+<style id="rt-native">html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}input,textarea,select,[contenteditable],.rt-selectable,.rt-selectable *{-webkit-user-select:text;user-select:text}img,a{-webkit-user-drag:none}a,button,[role=button]{outline:none}</style>
+</head>
+<body>
+    <header>
+        حرامي السيارات اليمن
+    </header>
+    <div class="container">
+        <div class="card" onclick="window.location.href='map.html'">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect width='120' height='120' fill='%23e0e0e0'/><path d='M20,20L40,40L60,20L80,40L100,20' stroke='%234CAF50' stroke-width='5' fill='none'/><circle cx='60' cy='60' r='10' fill='%23FF5722'/></svg>" alt="خريطة">
+            <div class="card-content">
+                <h3>الخريطة</h3>
+                <p>استخدم الخريطة للتنقل والبحث عن السيارات.</p>
+            </div>
+        </div>
+        <div class="card" onclick="window.location.href='missions.html'">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect width='120' height='120' fill='%23e0e0e0'/><path d='M20,20L100,20L100,100L20,100Z' stroke='%234CAF50' stroke-width='5' fill='none'/><circle cx='60' cy='60' r='10' fill='%23FF5722'/></svg>" alt="مهام">
+            <div class="card-content">
+                <h3>المهام</h3>
+                <p>اطلع على المهام المتاحة وابدأ في تنفيذها.</p>
+            </div>
+        </div>
+        <div class="card" onclick="window.location.href='profile.html'">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect width='120' height='120' fill='%23e0e0e0'/><circle cx='60' cy='60' r='40' fill='%234CAF50'/><circle cx='60' cy='60' r='20' fill='%23FF5722'/></svg>" alt="ملف شخصي">
+            <div class="card-content">
+                <h3>الملف الشخصي</h3>
+                <p>عرض وتعديل معلومات ملفك الشخصي.</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <a href="map.html">الخريطة</a>
+        <a href="missions.html">المهام</a>
+        <a href="profile.html">الملف الشخصي</a>
+    </footer>
+</body>
+</html>
