@@ -26,5 +26,9 @@
   "profile.html": {
     "op": "add",
     "timestamp": 1798069374893
+  },
+  "splash.html": {
+    "op": "add",
+    "timestamp": 1798069387629
   }
 }
