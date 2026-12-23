@@ -1,0 +1,24 @@
+{
+  "template": "textonly",
+  "durationMs": 2200,
+  "logoUploadedPath": "",
+  "customHtml": "",
+  "gradientColors": [
+    "#4CAF50",
+    "#388E3C"
+  ],
+  "spinnerColor": "#4CAF50",
+  "dotsColor": "#4CAF50",
+  "fontMode": "google",
+  "fontGoogleName": "cairo",
+  "fontCustomUrl": "",
+  "fontUploadedDataUrl": "",
+  "fontUploadedFileName": "",
+  "logoBorderEnabled": false,
+  "logoBorderColor": "#ffffff",
+  "logoBorderRadius": null,
+  "textAnimation": "default",
+  "textAnimDirection": "",
+  "RosTrickThemes": [],
+  "RosTrickColors": []
+}
