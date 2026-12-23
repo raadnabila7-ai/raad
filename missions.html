@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>المهام</title>
+  <style>
+    :root {
+      --primary: #4CAF50;
+      --primary-dark: #388E3C;
+      --accent: #FFC107;
+      --highlight: #FF5722;
+      --control: #2196F3;
+    }
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom) 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background-color: var(--primary-dark);
+      color: white;
+      padding: 16px;
+      text-align: center;
+    }
+    .container {
+      padding: 16px;
+    }
+    .mission-card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      margin-bottom: 16px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+    }
+    .mission-card img {
+      width: 80px;
+      height: 80px;
+      margin-left: 16px;
+      border-radius: 8px;
+    }
+    .mission-card h3 {
+      margin: 0 0 8px 0;
+      color: var(--primary);
+    }
+    .mission-card p {
+      margin: 0;
+      font-size: 14px;
+      color: #666;
+    }
+    .difficulty {
+      font-weight: bold;
+    }
+    .easy {
+      color: var(--primary);
+    }
+    .medium {
+      color: var(--accent);
+    }
+    .hard {
+      color: var(--highlight);
+    }
+    .footer {
+      text-align: center;
+      padding: 16px;
+      background-color: var(--primary-dark);
+      color: white;
+    }
+    a {
+      color: var(--control);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+<style id="rt-native">html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}input,textarea,select,[contenteditable],.rt-selectable,.rt-selectable *{-webkit-user-select:text;user-select:text}img,a{-webkit-user-drag:none}a,button,[role=button]{outline:none}</style>
+</head>
+<body>
+  <header>
+    <h1>المهام</h1>
+  </header>
+  <div class="container" id="missions-container"></div>
+  <footer class="footer">
+    <a href="map.html">الخريطة</a> | <a href="profile.html">الملف الشخصي</a>
+  </footer>
+  <script>
+    function loadJson(u) {
+      return new Promise(function(ok, no) {
+        var x = new XMLHttpRequest();
+        x.open("GET", u, true);
+        x.onload = function() {
+          if (x.status === 200 || x.status === 0) {
+            try {
+              ok(JSON.parse(x.responseText));
+            } catch (e) {
+              no(e);
+            }
+          } else {
+            no(new Error("HTTP " + x.status));
+          }
+        };
+        x.onerror = function() {
+          no(new Error("network"));
+        };
+        x.send();
+      });
+    }
+
+    function renderMissions(missions) {
+      const container = document.getElementById('missions-container');
+      missions.forEach(mission => {
+        const card = document.createElement('div');
+        card.className = 'mission-card';
+        card.innerHTML = `
+          <img src="${mission.image}" alt="${mission.title}">
+          <div>
+            <h3>${mission.title}</h3>
+            <p>${mission.description}</p>
+            <p class="difficulty ${mission.difficulty === 'سهلة' ? 'easy' : mission.difficulty === 'متوسطة' ? 'medium' : 'hard'}">صعوبة: ${mission.difficulty}</p>
+            <p class="reward"><strong>الجائزة:</strong> ${mission.reward}</p>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    loadJson('missions.json').then(missions => {
+      renderMissions(missions);
+    }).catch(error => {
+      console.error('Error loading missions:', error);
+      document.getElementById('missions-container').innerHTML = '<p>حدث خطأ أثناء تحميل المهام. يرجى المحاولة مرة أخرى.</p>';
+    });
+  </script>
+</body>
+</html>
