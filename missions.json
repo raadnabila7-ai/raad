@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mission1",
+    "title": "سرقة سيارة عائلية",
+    "description": "قم بسرقة سيارة عائلية من مواقف وسط مدينة صنعاء. تأكد من عدم التعرض للمراقبة.",
+    "difficulty": "سهلة",
+    "reward": "1000 ريال يمني",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect x='10' y='50' width='100' height='40' fill='%23D3D3D3'/><rect x='20' y='70' width='20' height='20' fill='%23A9A9A9'/><rect x='60' y='70' width='20' height='20' fill='%23A9A9A9'/></svg>"
+  },
+  {
+    "id": "mission2",
+    "title": "السيارة الرياضية المخبأة",
+    "description": "ابحث عن سيارة رياضية مخبأة في منطقة صحراوية بالقرب من تعز. استخدم الخريطة للعثور عليها.",
+    "difficulty": "متوسطة",
+    "reward": "2500 ريال يمني",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect x='10' y='50' width='100' height='30' fill='%23FF4500'/><rect x='20' y='60' width='20' height='20' fill='%23A9A9A9'/><rect x='60' y='60' width='20' height='20' fill='%23A9A9A9'/></svg>"
+  },
+  {
+    "id": "mission3",
+    "title": "سرقة شاحنة مواد بناء",
+    "description": "قم بسرقة شاحنة مواد بناء من موقع بناء في مأرب. احذر من الحراس.",
+    "difficulty": "صعبة",
+    "reward": "4000 ريال يمني",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect x='10' y='40' width='100' height='50' fill='%23B8860B'/><rect x='20' y='50' width='20' height='40' fill='%23A9A9A9'/><rect x='60' y='50' width='20' height='40' fill='%23A9A9A9'/></svg>"
+  },
+  {
+    "id": "mission4",
+    "title": "السيارة الدبلوماسية",
+    "description": "سرقة سيارة دبلوماسية من مواقف السفارة في عدن. هذه المهمة محفوفة بالمخاطر.",
+    "difficulty": "صعبة للغاية",
+    "reward": "6000 ريال يمني",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect x='10' y='50' width='100' height='40' fill='%23008B8B'/><rect x='20' y='70' width='20' height='20' fill='%23A9A9A9'/><rect x='60' y='70' width='20' height='20' fill='%23A9A9A9'/></svg>"
+  },
+  {
+    "id": "mission5",
+    "title": "شاحنة الوقود",
+    "description": "قم بسرقة شاحنة وقود من طريق إب-تعز. ستحتاج إلى خطة محكمة.",
+    "difficulty": "متوسطة",
+    "reward": "3000 ريال يمني",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect x='10' y='40' width='100' height='50' fill='%23FFD700'/><rect x='20' y='50' width='20' height='40' fill='%23A9A9A9'/><rect x='60' y='50' width='20' height='40' fill='%23A9A9A9'/></svg>"
+  },
+  {
+    "id": "mission6",
+    "title": "سيارة الشرطة",
+    "description": "سرقة سيارة شرطة من مركز شرطة الحديدة. تحذير: هذه المهمة خطيرة جدا!",
+    "difficulty": "صعبة للغاية",
+    "reward": "7000 ريال يمني",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect x='10' y='50' width='100' height='40' fill='%230000FF'/><rect x='20' y='70' width='20' height='20' fill='%23A9A9A9'/><rect x='60' y='70' width='20' height='20' fill='%23A9A9A9'/></svg>"
+  },
+  {
+    "id": "mission7",
+    "title": "السيارة الفاخرة",
+    "description": "قم بسرقة سيارة فاخرة من منتجع سياحي في جزيرة سقطرى. تأكد من عدم وجود شهود.",
+    "difficulty": "متوسطة",
+    "reward": "3500 ريال يمني",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect x='10' y='50' width='100' height='40' fill='%23FF69B4'/><rect x='20' y='70' width='20' height='20' fill='%23A9A9A9'/><rect x='60' y='70' width='20' height='20' fill='%23A9A9A9'/></svg>"
+  },
+  {
+    "id": "mission8",
+    "title": "الشاحنة العسكرية",
+    "description": "سرقة شاحنة عسكرية من قاعدة عسكرية في صنعاء. هذه المهمة محفوفة بالمخاطر.",
+    "difficulty": "صعبة للغاية",
+    "reward": "8000 ريال يمني",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><rect x='10' y='40' width='100' height='50' fill='%23228B22'/><rect x='20' y='50' width='20' height='40' fill='%23A9A9A9'/><rect x='60' y='50' width='20' height='40' fill='%23A9A9A9'/></svg>"
+  }
+]
