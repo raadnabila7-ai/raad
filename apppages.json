@@ -42,5 +42,9 @@
   "add_task.html": {
     "op": "add",
     "timestamp": 1798070087518
+  },
+  "task_details.html": {
+    "op": "add",
+    "timestamp": 1798070150174
   }
 }
