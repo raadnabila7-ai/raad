@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>الخريطة</title>
+    <style>
+        :root {
+            --primary: #4CAF50;
+            --primary-dark: #388E3C;
+            --accent: #FFC107;
+            --highlight: #FF5722;
+            --control: #2196F3;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f0f0;
+        }
+        header {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 16px;
+            text-align: center;
+            font-size: 20px;
+        }
+        .map-container {
+            position: relative;
+            width: 100%;
+            height: 80vh;
+            background-color: #e0e0e0;
+            margin: 16px auto;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .map-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .navigation {
+            display: flex;
+            justify-content: space-around;
+            padding: 16px;
+            background-color: white;
+            border-top: 1px solid #ddd;
+        }
+        .navigation a {
+            text-decoration: none;
+            color: var(--control);
+            font-size: 16px;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        .navigation a:active {
+            background-color: var(--control);
+            color: white;
+        }
+    </style>
+<style id="rt-native">html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}input,textarea,select,[contenteditable],.rt-selectable,.rt-selectable *{-webkit-user-select:text;user-select:text}img,a{-webkit-user-drag:none}a,button,[role=button]{outline:none}</style>
+</head>
+<body>
+    <header>خريطة اليمن</header>
+    <div class="map-container">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect width='800' height='600' fill='%23f0f0f0'/%3E%3Cpath d='M100 100 L700 100 L700 500 L100 500 Z' fill='%23d3d3d3'/%3E%3Cpath d='M200 200 L600 200 L600 400 L200 400 Z' fill='%23a9a9a9'/%3E%3Ccircle cx='400' cy='300' r='50' fill='%23ff5722'/%3E%3C/svg%3E" alt="خريطة اليمن">
+    </div>
+    <div class="navigation">
+        <a href="missions.html">المهام</a>
+    </div>
+</body>
+</html>
