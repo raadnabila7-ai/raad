@@ -2,5 +2,9 @@
   "missions.json": {
     "op": "add",
     "timestamp": 1798069250578
+  },
+  "home.html": {
+    "op": "add",
+    "timestamp": 1798069278713
   }
 }
